@@ -1,4 +1,4 @@
-# Scope:
+## Scope:
 
 Find Mapping between the book  “97 Things Every Programmer Should Know: Collective Wisdom from the
 Experts” and an article “Best Practices for Scientific Computing”.
