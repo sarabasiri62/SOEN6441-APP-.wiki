@@ -21,4 +21,10 @@ We should implement the code by using the constraints listed in the [reference](
 
 ## Individual Task
 
-Sara Basiri -  
+Sara Basiri -  Incarnation 1 implementation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf).
+
+Basireddy Sandeep Kumar - Documentation, Reviewing Scope and Implementation to draw testcases of acceptance testing.  
+
+Sarthak Batra - Incarnation 2 implementation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf). 
+
+Manfred - 
