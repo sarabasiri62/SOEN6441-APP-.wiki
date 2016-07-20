@@ -1,4 +1,4 @@
-# Scope
+## Scope
 
 There are two circular beverage coasters of equal area. The purpose of this project is to find how far the two coasters need to be moved on top of each other such that the area of the overlapping region is half the area of any one of the coasters.
 
