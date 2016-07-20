@@ -7,9 +7,7 @@ Experts” and an article “Best Practices for Scientific Computing”.
 
 Wed 6 july 5pm - 6pm [Discussion about the project]      
 
-
 Wed 6 july 9pm - 10:30 [Discussion with POD and task assignment]
-
 
 Wed 8 july 12pm - 10pm [Finishing pending tasks, Document review, Submission]
 
