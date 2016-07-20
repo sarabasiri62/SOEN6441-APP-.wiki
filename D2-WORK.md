@@ -15,7 +15,7 @@ We should implement the code by using the constraints listed in the [reference](
 
 18 July 12pm - 5:45pm [work on implementation]
 
-18 July 9:15pm - 10:15pm [POD session 
+18 July 9:15pm - 10:15pm [Discussion with POD] 
 
 20 July 10am - 5:30pm [work on implementation]
 
