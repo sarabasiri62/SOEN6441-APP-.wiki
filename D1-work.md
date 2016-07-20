@@ -14,6 +14,9 @@ Wed 8 july 12pm - 10pm [Finishing pending tasks, Document review, Submission]
 # Individual Task
 
 Sara Basiri - Task 1 and 2 in “Best Practices for Scientific Computing”.
+
 Basireddy Sandeep Kumar - Task 3 and 4 in “Best Practices for Scientific Computing”.
+
 Sarthak Batra - Task 5 and 6 in “Best Practices for Scientific Computing”.
+
 Manfred - Task 7 and 8 in “Best Practices for Scientific Computing”.
