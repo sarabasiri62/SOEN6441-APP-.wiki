@@ -1,2 +1,17 @@
 # Scope
 
+There are two circular beverage coasters of equal area. The purpose of this project is to find how far the two coasters need to be moved on top of each other such that the area of the overlapping region is half the area of any one of the coasters.
+
+Let R be the radius of any one of the coasters, and let α be the angle with vertex at the
+center of the circle, as shown in solution section Figure [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/project_description.pdf) .
+Then the length l of the segment X1X2 is given by the equation 
+l = 2R(1 – cos(α/2)), and
+α is given by the equation: α – sin(α) = π/2.
+
+We should implement the code by using the constraints listed in the [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf).
+
+# Meeting Timings
+
+
+
+
