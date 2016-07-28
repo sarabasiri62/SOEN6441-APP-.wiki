@@ -19,14 +19,27 @@ We should implement the code by using the constraints listed in the [reference](
 
 20 July 10am - 5:30pm [work on implementation]
 
+22 July 12pm - 7pm [Documentation]
+
+23 July 1pm - 9:30pm [Documentation]
+
+25 July 10am - 6pm [Documentation]
+
+25 July 9:15pm - 11pm [Discussion with POD] 
+
+27 July 11:30am - 6pm [Documentation]
+ 
+27 July 9:15pm - 11pm  [Discussion with POD] 
+
+
 
 
 ## Individual Task
 
-Sara Basiri -  Incarnation 1 implementation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf).
+Sara Basiri -  Incarnation 1 implementation and documentation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf).
 
-Basireddy Sandeep Kumar - Documentation; mathematical computations of alpha, length and area; Reviewing Scope, design and Implementation to draw testcases of acceptance testing.  
+Basireddy Sandeep Kumar - Documentation; mathematical computations of alpha, length and area; Reviewing Scope.
 
-Sarthak Batra - Incarnation 2 implementation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf). 
+Sarthak Batra - Incarnation 2 implementation and documentation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf). 
 
 Manfred - 
