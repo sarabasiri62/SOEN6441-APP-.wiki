@@ -13,23 +13,23 @@ We should implement the code by using the constraints listed in the [reference](
 
 ## Meeting Timings
 
-18 July 12pm - 5:45pm [work on implementation]
+18 July 12:00pm - 5:45pm [work on implementation]
 
 18 July 9:15pm - 10:15pm [Discussion with POD] 
 
-20 July 10am - 5:30pm [work on implementation]
+20 July 10:00am - 5:30pm [work on implementation]
 
-22 July 12pm - 7pm [Documentation]
+22 July 12:00pm - 7:00pm [Documentation]
 
-23 July 1pm - 9:30pm [Documentation]
+23 July 1:00pm - 9:30pm [Documentation]
 
-25 July 10am - 6pm [Documentation]
+25 July 10:00am - 6:00pm [Documentation]
 
-25 July 9:15pm - 11pm [Discussion with POD] 
+25 July 9:15pm - 11:00pm [Discussion with POD] 
 
-27 July 11:30am - 6pm [Documentation]
+27 July 11:30am - 6:00pm [Documentation]
  
-27 July 9:15pm - 11pm  [Discussion with POD] 
+27 July 9:15pm - 11:00pm  [Discussion with POD] 
 
 
 
