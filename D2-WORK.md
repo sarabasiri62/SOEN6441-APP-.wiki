@@ -31,6 +31,10 @@ We should implement the code by using the constraints listed in the [reference](
  
 27 July 9:15pm - 11:00pm  [Discussion with POD] 
 
+28 July 10:00am - 5:00pm [Documentation]
+
+29 July 11:00am - 9:00pm [Editing and Submission] 
+
 
 
 
