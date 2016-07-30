@@ -38,7 +38,7 @@ We should implement the code by using the constraints listed in the [reference](
 
 Sara Basiri -  Incarnation 1 implementation and documentation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf).
 
-Basireddy Sandeep Kumar - Documentation; mathematical computations of alpha, length and area; Reviewing Scope.
+Basireddy Sandeep Kumar - Documentation; mathematical computations of alpha, length and area; Reviewing Scope; Beginning of unit tests and acceptance test.
 
 Sarthak Batra - Incarnation 2 implementation and documentation [reference](http://users.encs.concordia.ca/~kamthan/courses/soen-6441/d2.pdf). 
 
