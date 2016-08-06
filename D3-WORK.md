@@ -1,11 +1,11 @@
-Scope
+# **Scope**
 
 
-Meeting Timings
+**# Meeting Timings**
 
 
 
-Individual Task
+**# Individual Task**
 
 Sara Basiri - 
 
