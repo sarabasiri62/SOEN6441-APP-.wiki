@@ -2,9 +2,9 @@
 
 
 # **Meeting Timings**
-Friday, 8/5/2016, 9PM-2AM---   
-Saturday, 8/6/2016, 12AM-9PM---
-Sunday, 8/7/2016, 12AM-9PM
+Friday, 8/5/2016, 9PM-2AM.               
+Saturday, 8/6/2016, 12AM-9PM.
+Sunday, 8/7/2016, 12AM-9PM.
 
 # **Individual Task**
 
