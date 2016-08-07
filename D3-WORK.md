@@ -6,7 +6,7 @@ Providing a comparative study of incarnation 1 and incarnation 2 in D2.
 
 # **Meeting Timings**
 Friday, 5-August-2016, 9PM-2AM.               
-Saturday, 6-August-2016, 12AM-9PM.
+Saturday, 6-August-2016, 12AM-9PM.       
 Sunday, 7-August-2016, 12AM-9PM.
 
 # **Individual Task**
