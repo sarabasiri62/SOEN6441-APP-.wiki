@@ -11,10 +11,10 @@ Sunday, 7-August-2016, 12AM-9PM.
 
 # **Individual Task**
 
-Sara Basiri - reviewing source code for incarnation 2, reviewing some test cases, documentation, working on presentation 
+Sara Basiri - Reviewing source code for incarnation 2, reviewing some test cases, documentation, working on presentation 
 power point preparation. 
 
-Basireddy Sandeep Kumar -
+Basireddy Sandeep Kumar - Writing Junit Test cases, Acceptance Test cases and code coverage.
 
 Sarthak Batra - 
 
